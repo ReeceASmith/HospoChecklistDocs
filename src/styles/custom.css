@@ -1,0 +1,29 @@
+﻿/* Dark mode colors. */
+:root {
+    --sl-color-accent-low: #0e2c00;
+    --sl-color-accent: #367d00;
+    --sl-color-accent-high: #b0d6a1;
+    --sl-color-white: #ffffff;
+    --sl-color-gray-1: #e6f1e5;
+    --sl-color-gray-2: #b9c6b8;
+    --sl-color-gray-3: #7a9478;
+    --sl-color-gray-4: #485f46;
+    --sl-color-gray-5: #293f27;
+    --sl-color-gray-6: #172d16;
+    --sl-color-black: #111b11;
+}
+/* Light mode colors. */
+:root[data-theme='light'] {
+    --sl-color-accent-low: #c4e1b9;
+    --sl-color-accent: #347900;
+    --sl-color-accent-high: #173d00;
+    --sl-color-white: #111b11;
+    --sl-color-gray-1: #172d16;
+    --sl-color-gray-2: #293f27;
+    --sl-color-gray-3: #485f46;
+    --sl-color-gray-4: #7a9478;
+    --sl-color-gray-5: #b9c6b8;
+    --sl-color-gray-6: #e6f1e5;
+    --sl-color-gray-7: #f3f8f2;
+    --sl-color-black: #ffffff;
+}
