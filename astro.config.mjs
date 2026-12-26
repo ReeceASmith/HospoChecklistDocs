@@ -6,8 +6,10 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'My Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
+			title: 'HospoChecklist',
+			social: [
+				{ icon: 'external', label: 'HospoChecklist', href: 'https://hospochecklist.com/' }
+			],
 			sidebar: [
 				{
 					label: 'Guides',
@@ -23,7 +25,10 @@ export default defineConfig({
 			],
 			customCss: [
 				'./src/styles/custom.css',
-			]
+			],
+			components: {
+				Header: './src/components/Header.astro',
+			}
 		}),
 	],
 });
